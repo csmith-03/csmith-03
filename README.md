@@ -13,13 +13,6 @@
 - 😄 Pronouns: He/Him
 <hr>
 
-### 📈 GitHub Analytics
-
-<div align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=csmith-03&theme=prussian&hide_border=true" alt="Channing's GitHub Streak" width="80%" />
-</div>
-<hr>
-
 ### 🛠️ My Expertise
 
 **Frontend:**
