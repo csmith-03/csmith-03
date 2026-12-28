@@ -7,11 +7,11 @@
   </a>
 </div>
 
-### 👋 Hello there!
+<!-- ### 👋 Hello there!
 
 - 🔭 I’m a software engineer who builds out web applications and who integrates applications with ServiceNow.
 - 😄 Pronouns: He/Him
-<hr>
+<hr> -->
 
 ### 🛠️ My Expertise
 
